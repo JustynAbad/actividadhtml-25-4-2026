@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Registro de Usuario
+
+    </h1>
+
+    <form method="post">
+        <fieldset>
+            <legend>Registro de Usuario</legend>
+
+            <label for="">Nombre: </label><input valu="Justyn" id="Nombre" type="text" required maxlength="24" minlength="3">
+            <br>
+            <label for="apellido">apellido:</label><input
+            id="apellido" type="text"required  maxlength="24" minlength="3">
+            <br>
+            <label for="edad">edad: </label><input step="1" id="edad" type="number" name="edad" min="1" max="90">
+            <br>
+            <label for=" Fecha de Nacimiento">Fecha de Nacimiento </label> <input type="date"  name="fecha nacimiento ">
+            <br> 
+            <!-- Sexo -->
+<label for="sexo">Sexo:</label>
+<input type="radio" name="sexo" value="masculino"> Masculino
+<input type="radio" name="sexo" value="femenino"> Femenino
+<input type="radio" name="sexo" value="otro"> Otro
+<br><br>
+
+<!-- Color favorito -->
+<label for="color">Color favorito:</label>
+<input type="color" id="color" name="color">
+<br><br>
+
+
+<label for="musica">Música favorita:</label>
+<select id="musica" name="musica">
+    <option value="pop">Pop</option>
+    <option value="rock">Rock</option>
+    <option value="reggaeton">Reggaetón</option>
+    <option value="electronica">Electrónica</option>
+    <option value="clasica">Clásica</option>
+</select>
+<br><br>
+
+            <label for="apellido">apellido:</label><input placeholder="Escriba su apellido"
+            id="apellido" type="email"required ">
+            <label for="">importa tu foto:</label><input type="file" accept="jpg">
+            <br>
+            <input type="hidden">
+            <br>
+            <label for="">contraseña:</label><input type="password">
+              
+        </fieldset>
+        <button type="submit">enviar</button>
+    </form>
+</body>
+</html>
